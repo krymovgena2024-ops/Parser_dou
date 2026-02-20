@@ -1,0 +1,6 @@
+__pycache__/
+all_vacancies.json
+all_links.json
+.venv/
+.env
+*.log
